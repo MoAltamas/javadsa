@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/MoAltamas/javadsa/tree/master/1357-apply-discount-every-n-orders) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/MoAltamas/javadsa/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/MoAltamas/javadsa/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2301-match-substring-after-replacement](https://github.com/MoAltamas/javadsa/tree/master/2301-match-substring-after-replacement) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/MoAltamas/javadsa/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/MoAltamas/javadsa/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/MoAltamas/javadsa/tree/master/3483-unique-3-digit-even-numbers) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/MoAltamas/javadsa/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/MoAltamas/javadsa/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2288-apply-discount-to-prices](https://github.com/MoAltamas/javadsa/tree/master/2288-apply-discount-to-prices) |
+| [2301-match-substring-after-replacement](https://github.com/MoAltamas/javadsa/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/MoAltamas/javadsa/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/MoAltamas/javadsa/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/MoAltamas/javadsa/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/MoAltamas/javadsa/tree/master/1470-shuffle-the-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/MoAltamas/javadsa/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/MoAltamas/javadsa/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/MoAltamas/javadsa/tree/master/2301-match-substring-after-replacement) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/MoAltamas/javadsa/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/MoAltamas/javadsa/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/MoAltamas/javadsa/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -348,4 +351,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/MoAltamas/javadsa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/MoAltamas/javadsa/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
