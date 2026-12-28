@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/MoAltamas/javadsa/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/MoAltamas/javadsa/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/MoAltamas/javadsa/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/MoAltamas/javadsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/MoAltamas/javadsa/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Recursion
 |  |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/MoAltamas/javadsa/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/MoAltamas/javadsa/tree/master/2256-minimum-average-difference) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/MoAltamas/javadsa/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/MoAltamas/javadsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Backtracking
 |  |
 | ------- |
